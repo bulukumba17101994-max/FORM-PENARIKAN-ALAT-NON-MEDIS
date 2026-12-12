@@ -1,0 +1,6 @@
+{
+  "name": "Form Penarikan Alat RSUD Siwa",
+  "description": "Aplikasi penginputan, pencetakan, dan manajemen Form Penarikan Alat Non Medis UPTD RSUD Siwa Kabupaten Wajo dengan logo dan kop resmi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
